@@ -82,7 +82,7 @@
     },
     "quickapp" : {},
     "mp-weixin" : {
-        "appid" : "wxe25d0cfa8f82adc2",
+        "appid" : "",
         "setting" : {
             "urlCheck" : false,
             "minified" : true
